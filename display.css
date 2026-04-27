@@ -1,0 +1,19 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+.musicas{
+    margin-top: 20px;
+}
+.card img{
+    margin-top: 10px;
+    width: 300px;
+    border-radius: 20px; /*border-radius arredonda as bordas de uma imagem*/
+
+}
+.card{
+    width: 400px;
+    display: inline-block;
+}

@@ -1,0 +1,58 @@
+/*importando fonte do google; usamos o import sempre nas primeiras linhas para não perder o código de vista*/
+
+/*fontes do google*/
+@import url('https://fonts.googleapis.com/css2?family=Anek+Telugu:wdth,wght@75..125,100..800&family=Bitter:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*importando a fonte de stranger thinga*/
+@import url(https://db.onlinewebfonts.com/c/6fde0bef160b7c971ab1fc9e72c62f61?family=Stranger+Things+Outlined);
+
+/*fonte da honda*/
+@import url('https://fonts.cdnfonts.com/css/honda');
+
+/*reset basico*/
+
+*{
+    box-sizing: border-box; /*"*" ativa o box model = modelo de caixa*/
+    margin: 0%; /*espaçamento entre oa elementos*/
+    padding: 0%; /*espaçamento interno*/
+}
+
+h1{
+    font-family: "Anek Telugu", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+    font-size: 60px;
+    text-align: center;
+    
+    /*usamos "font-family" para alterar o tipo da fonte*/
+}
+
+p{
+    font-family: "Bitter", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-weight: lighter; 
+    
+    /*aumenta a expressura da fonte*/
+}
+
+h2{
+    text-align: center;
+    font-size: 50px;
+    font-family: "Stranger Things Outlined";
+    src: url("https://db.onlinewebfonts.com/t/6fde0bef160b7c971ab1fc9e72c62f61.eot");
+    src: url("https://db.onlinewebfonts.com/t/6fde0bef160b7c971ab1fc9e72c62f61.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/6fde0bef160b7c971ab1fc9e72c62f61.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/6fde0bef160b7c971ab1fc9e72c62f61.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/6fde0bef160b7c971ab1fc9e72c62f61.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/6fde0bef160b7c971ab1fc9e72c62f61.svg#Stranger Things Outlined")format("svg");
+}
+h3{
+    font-family: 'Hondafont', sans-serif;
+    text-align: center;
+    font-size: 50px;
+}
